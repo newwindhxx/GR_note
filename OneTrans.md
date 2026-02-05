@@ -9,7 +9,7 @@
 2. 模块分离会造成执行过程碎片化并增加延迟，而单一 Transformer 风格的骨干网络可复用大型语言模型（LLM）的优化技术（例如 KV 缓存、内存高效注意力机制和混合精度训练），从而实现更高效的规模化扩展
 
 # OneTrans架构
-![Alt text](image.png)
+![Alt text](pfile/image.png)
 ## 总览
 初始令牌序列表示为：
 $$

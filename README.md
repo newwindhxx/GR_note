@@ -1,2 +1,2 @@
 # GR_note
-GR learning note
+生成式推荐学习笔记
